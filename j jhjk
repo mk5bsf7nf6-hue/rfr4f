@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ethans Creations</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff;
+      color: #333;
+    }
+    header {
+      background-color: #ff6600;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+    nav {
+      background-color: #333;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: white;
+      padding: 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      background-color: #ff6600;
+    }
+    section {
+      padding: 2rem;
+      max-width: 800px;
+      margin: auto;
+    }
+    h2 {
+      color: #ff6600;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+    }
+    .product-card {
+      border: 1px solid #ddd;
+      padding: 1rem;
+      border-radius: 5px;
+    }
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ethans Creations</h1>
+    <p>Jewelry Wholesaler</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <h2>Welcome</h2>
+    <p>Ethans Creations is your trusted source for wholesale jewelry. We offer bold, beautiful pieces at unbeatable prices.</p>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Based in Kentucky, Ethans Creations specializes in sourcing and distributing high-quality jewelry for retailers and boutiques. Our mission is to deliver elegance and value with every piece.</p>
+  </section>
+
+  <section id="products">
+    <h2>Our Products</h2>
+    <div class="products">
+      <div class="product-card">
+        <h3>Gold Necklace</h3>
+        <p>Elegant and timeless design.</p>
+      </div>
+      <div class="product-card">
+        <h3>Silver Bracelet</h3>
+        <p>Perfect for everyday wear.</p>
+      </div>
+      <div class="product-card">
+        <h3>Gemstone Ring</h3>
+        <p>Bold colors and premium cuts.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: <a href="mailto:penixethan3@gmail.com">penixethan3@gmail.com</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Ethans Creations. All rights reserved.</p>
+  </footer>
+</body>
+</html>
